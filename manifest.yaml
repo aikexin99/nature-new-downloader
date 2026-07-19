@@ -1,0 +1,18 @@
+name: nature-new-downloader
+version: 1.0.0
+description: >
+  Download English open-access anesthesia-related papers (or general biomedical papers)
+  via NCBI E-utilities + Playwright browser automation. Optimized for environments where
+  direct HTTP downloads and PMC direct-PDF links are blocked by bot protection.
+
+always_load:
+  - SKILL.md
+
+references:
+  on_demand:
+    - condition: searching PubMed Central via NCBI E-utilities
+      path: scripts/search_pmc.py
+    - condition: downloading a single paper PDF through Playwright
+      path: scripts/download_one.py
+    - condition: batch search and download workflow
+      path: scripts/batch_download.py
