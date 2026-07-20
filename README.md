@@ -1,5 +1,7 @@
 # nature-new-downloader
 
+[中文介绍](README_CN.md)
+
 A pragmatic Playwright-first downloader for English open-access biomedical literature, optimized for environments where direct HTTP/PMC PDF downloads are blocked by anti-bot protection.
 
 ## Quick start
